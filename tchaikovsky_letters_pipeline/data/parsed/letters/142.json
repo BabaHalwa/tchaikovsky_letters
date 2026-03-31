@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2180)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "20 May/1 June 1869",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 165",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2180)",
+    "Date": "20 May/1 June 1869",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 165",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Я еду сегодня на 2 дня в Петербург и отвезу туда корректуру «\nСадко\n». Если тебе что-нибудь ещё нужно, пришли человека на почтовый поезд в 2½ часа.\nП. Чайковский",
+  "page_title": "Letter 142",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_142_b6745f1235f5.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "142",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_142",
+  "translation_text": "I'm going today to\nPetersburg\nfor 2 days and will take the proofs of \"\nSadko\n\" there. If you need anything further, send a man to the mail train at 2.30.\nP. Tchaikovsky"
+}

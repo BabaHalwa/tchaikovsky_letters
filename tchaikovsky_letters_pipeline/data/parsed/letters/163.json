@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Sergey Rachinsky"
+  ],
+  "addressee_raw": "Sergey Rachinsky",
+  "autograph_location": "Moscow : Russian State Archive of Literature and Art (ф. 427)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "November or December 1869",
+  "first_publication": "Красный архив (1940), No. 3, p. 246 (Russian translation) П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 191",
+  "metadata_raw": {
+    "Addressed to": "Sergey Rachinsky",
+    "Autograph Location": "Moscow : Russian State Archive of Literature and Art (ф. 427)",
+    "Date": "November or December 1869",
+    "Language": "French",
+    "Publication": "Красный архив (1940), No. 3, p. 246 (Russian translation) П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 191",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "French",
+  "original_text": "Cher ami!\nJe suis désolé de ne pas pouvoir venir demain ; j'ai promis de passer cette soirée chez un certain M[onsieu]r\nBorissof\net il m'est tout а fait impossible de ne pas y aller, vu que c'est moi qui suis le héros de la fête. Ainsi excusez moi et surtout plaignez moi, car j'ai bien envié de Vous voir et passer quelques heures avec Vous.\nР. Tschaikovsky",
+  "page_title": "Letter 163",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_163_176b821f558b.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "163",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_163",
+  "translation_text": "Dear friend!\nI'm sorry that I cannot come tomorrow; I've promised to spend this evening with a certain Monsieur\nBorisov\nand it's completely impossible for me not to go, in view of the fact that I'm the guest of honour. So excuse me, and above all, pity me, because I really wanted to see you and to spend a few hours with you.\nP. Tchaikovsky"
+}

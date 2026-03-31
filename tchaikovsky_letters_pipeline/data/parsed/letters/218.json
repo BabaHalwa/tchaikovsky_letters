@@ -1,0 +1,38 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1444)",
+  "categories": [
+    "Categories",
+    "Telegrams",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "7/19 December 1870",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 244",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1444)",
+    "Date": "7/19 December 1870",
+    "Language": "Russian",
+    "Notes": "Telegram",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 244",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Modest Tchaikovsky had asked his brother to send some money to him in Simbirsk .",
+  "original_language": "Russian",
+  "original_text": "Если денег не достало, телеграфируй. Через четыре дня пришлю ещё, в эту минуту нет.\nЧайковский",
+  "page_title": "Letter 218",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_218_5f8002d5e5e3.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "218",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_218",
+  "translation_text": "Telegraph me if money hasn't arrived\n[1]\n. Will send more in four days, none at the moment."
+}

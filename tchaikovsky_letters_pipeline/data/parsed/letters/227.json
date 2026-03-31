@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "January 1871",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 169 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 250",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "January 1871",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 169 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 250",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Толька!\nВчера я обедал у Дервиза с Извольским. Он первый начал говорить о тебе и поручил мне написать тебе, чтобы ты не сомневался насчёт перехода в Москву. У Манасеина есть твоя докладная записка, переданная ему Мотовиловым, и об тебе все знают и хлопочут. Впрочем, переход совершится не ранее декабря. Сначала ты будешь сделан следователем в уезде, а потом уж окончательно назначен в Москву. Извольский хлопочет о тебе в особенности по просьбе Алферьевой. Целую тебя крепко.\nНезависимо от всего этого я писал Адамову.",
+  "page_title": "Letter 227",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_227_c2dea013c112.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "227",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_227",
+  "translation_text": "Tolka\n!\nYesterday I had dinner with Izvolsky at Derviz's. He started talking about you first, and instructed me to write to you so that you wouldn't have any doubts about moving to\nMoscow\n. Manasein has your report, given to him by Motovilov, and everyone knows about it and is concerned for you. Anyway, the move won't happen until December. Initially you will be made an investigator in the district, and then finally assigned to\nMoscow\n. Izvolsky will be looking after you, at Alferyeva's specific request. I kiss you hard.\nRegardless of all this, I've written to Adamov."
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2148)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1868",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 152",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2148)",
+    "Date": "1868",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 152",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Милостивый государь!\nПётр Иванович!\nУбедительно прошу Вас дать мне взаймы 50 р[ублей] сер[ебром] на самый короткий срок и во всяком случае не позже, как по 1-е число. Умоляю Вас не отказать мне в сей нижайшей просьбе.\nВаш покорный слуга,\nП. Чайковский",
+  "page_title": "Letter 128",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_128_aa5a52a0c2d7.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "128",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_128",
+  "translation_text": "Gracious Sir!\nPyotr Ivanovich\n!\nI earnestly ask you to lend me 50 silver rubles for the shortest possible time, and in any case no longer than the 1st of the month. I beg you not to refuse me this most modest request.\nYour humble servant,\nP. Tchaikovsky"
+}

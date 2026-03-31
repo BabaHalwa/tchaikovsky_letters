@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "mid/late December 1869",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 141 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 194",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "mid/late December 1869",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 141 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 194",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Посылаю тебе, Толя, письмо Адамова. Прочти его и напиши мне своё а нем мнение.\nЦелую тебя в обе щёчки и в бородавку на ухе.\n(Не удивляйся, что на нем ноты; это я записал одну персидскую мелодию, пришли письмо назад.)\nКлименко просит меня передать поцелуй тебе и Губерту.",
+  "page_title": "Letter 167",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_167_8a226bfbf82e.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "167",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_167",
+  "translation_text": "Tolya\n, I'm sending you Adamov's letter. Read it and tell me your opinion.\nI kiss you on both cheeks and the wart on your ear.\n(Don't be surprised that there's music on it; I noted down a Persian melody — send the letter back.)\nKlimenko\nasks me to send a kiss to you and\nHubert\n."
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 33–34)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "after 24 December 1869/5 January 1870",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 54 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 198 (\"late December 1869\") Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 149–150",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 33–34)",
+    "Date": "after 24 December 1869/5 January 1870",
+    "Language": "Russian",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 54 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 198 (\"late December 1869\") Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 149–150",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Balakirev had been invited to conduct a Russian Musical Society concert in Moscow in January 1870. See also Letter 170 to Balakirev , 20 December 1869/1 January 1870. ↑ In his letter to Tchaikovsky of 22 December 1869/3 January 1870, Balakirev had set out the provisional programme of works which he wanted to conduct at the RMS concert in Moscow : Schumann 's Symphony No. 1 in B-flat major; Rimsky-Korsakov 's Serbian Fantasy ; some choruses by Dargomyzhsky ; and his own Overture on Czech Themes . He had also suggested that Désirée Artôt-Padilla might be persuaded to sing Mariya's romance from Act III of Cui 's opera William Ratcliff at this concert. See Balakirev 's letter in Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 149.",
+  "original_language": "Russian",
+  "original_text": "Милый друг!\nНик[олай] Рубинштейн просит известить Вас, что по не зависящим от него обстоятельствам, концерта нельзя будет дать ранее 9-го числа; итак, выберите или этот день, или же 16 число. Он будет играть в Вашем концерте, но дирижировать будет, по всей вероятности,  Лауб; впрочем, об этом обстоятельстве поговорите, когда приедете. Об Арто нечего и думать, — но если хотите, романс Марии может спеть Александрова.\nПоздравляю Вас с праздниками.\nП. Чайковский",
+  "page_title": "Letter 172",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_172_3005782ef802.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "172",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_172",
+  "translation_text": "Dear friend!\nNikolay Rubinstein\nasks me to inform you that, due to circumstances beyond his control, the concert cannot take place before the 9th\n[1]\n. So please choose either that date or the 16th. He will play in your concert, but the conductor will in all likelihood be\nLaub\n. However, you can discuss this detail when you get here.\nArtôt\n's participation is quite out of the question, but if you wish,\nAleksandrova\ncan sing Mariya's romance\n[2]\n.\nCompliments of the season!\nP. Tchaikovsky"
+}

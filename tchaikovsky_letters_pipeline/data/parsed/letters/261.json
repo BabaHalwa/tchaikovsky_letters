@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by June 1872",
+  "first_publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 65 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 278–279 П. И. Чайковский. Забытое и новое (1995), p. 86",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "by June 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve Includes a short humorous verse: As Soon as the Game is Over ( TH 378)",
+    "Publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 65 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 278–279 П. И. Чайковский. Забытое и новое (1995), p. 86",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Мы хотим сегодня вечером поиграть с Кашкиным в 4 руки, но под непременным условием, чтоб и ты был. Отвечай немедленно, можешь ли быть и как рано. Я полагаю часов в 8. Игра будет у меня.\nКак только кончится игра,\nПодастся свежая икра,\nА к ней очищенная водка\nИ даже (может быть) селёдка.\nПётр Великий",
+  "page_title": "Letter 261",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_261_281258fce217.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "261",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_261",
+  "translation_text": "We want to play 4 hands with\nKashkin\nthis evening, but under the strict condition that yoy are there too. Reply immediately if you can come and how early. I think it will be at 8. The game will be at mine.\nAs soon as the game is over,\nFresh caviar will be served,\nAnd with it the most refined vodka,\nAnd (perhaps) even herring too.\nPeter the Great"
+}

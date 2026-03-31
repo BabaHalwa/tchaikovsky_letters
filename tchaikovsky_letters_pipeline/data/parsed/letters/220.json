@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 1) [view ]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1870 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 245",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 1) [view ]",
+    "Date": "1870 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 245",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to 1870 by Karl Albrecht .",
+  "original_language": "Russian",
+  "original_text": "Милый Карл!\nПришли мне, пожалуйста, три или лучше 5 рублей, а также если можно, афиши и газеты.\nВчера я встретил театрального арфиста, который меня просил прислать к сегодняшнему вечеру в театр партию арфы из танцев «\nВоеводы\n», ибо в театре нет, а сегодня «Танцы» играют.\nЗаранее целую твою ручку, к[ото]рая вынет из бумажника 5 рублей.\nП. Чайковский",
+  "page_title": "Letter 220",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_220_0b477e61c74d.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "220",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_220",
+  "translation_text": "Dear\nKarl\n!\nPlease send me three or preferably 5 rubles, and also if possible posters and newspapers.\nYesterday I met a theatrical artist, who asked me to send the harp part from the \"\nVoyevoda\n\" dances to the theatre by tonight, because they are not in the theatre, although the \"Dances\" will be played tonight.\nI kiss in advance the hand which will be pulling 5 rubles from your wallet.\nP. Tchaikovsky"
+}

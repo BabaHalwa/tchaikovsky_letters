@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2169)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "early/mid-February 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 275",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2169)",
+    "Date": "early/mid-February 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 275",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Two Pieces, Op. 10 , for piano.",
+  "original_language": "Russian",
+  "original_text": "Милый Пётр!\nПосылаю тебе моего Мишу с пиэсами; пиэсы возьми, а Мишу возврати мне, вручив ему в запечатанном письме следуемый мне гонорарий (40 р[ублей] сер[ебром]).\nТвой неизменный друг.\nП. Чайковский",
+  "page_title": "Letter 253",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_253_73a9fef67dab.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "253",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_253",
+  "translation_text": "Dear\nPyotr\n!\nI'm sending you my\nMisha\nwith the pieces\n[1]\n; take them, and hand him a sealed envelope containing my fee (40 silver rubles), which\nMisha\nwill bring back to me.\nYour abiding friend.\nP. Tchaikovsky"
+}

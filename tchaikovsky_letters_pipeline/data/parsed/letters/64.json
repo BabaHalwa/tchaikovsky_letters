@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Vasily Kologrivov"
+  ],
+  "addressee_raw": "Vasily Kologrivov",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 12 , No. 4a)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "8/20 January 1863",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 76",
+  "metadata_raw": {
+    "Addressed to": "Vasily Kologrivov",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 12 , No. 4a)",
+    "Date": "8/20 January 1863",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 76",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": "↑ The famous Italian flautist Cesare Ciardi (1818–1877) was based in Russia from 1853 and taught Tchaikovsky the flute at the Saint Petersburg Conservatory. Tchaikovsky became highly proficient in this instrument and was able to take part in student concerts and chamber music soirées requiring the flute during his time at the Conservatory.",
+  "original_language": "Russian",
+  "original_text": "Милостивый государь!\nВасилий Алексеевич!\nИмею честь уведомить Вас, что по некоторым домашним обстоятельствам я не могу явиться на урок к г. Чиарди.\nС глубочайшим почтением имею честь быть Вашим покорнейшим слугою.\nП. Чайковский\nЯнваря 8. 1863 г[ода]",
+  "page_title": "Letter 64",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_64_648547155552.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "64",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_64",
+  "translation_text": "Gracious Sir!\nVasily Alekseyevich\n!\nI have the honour of informing you that, due to some family circumstances, I am unable to attend Mr Ciardi's lesson\n[1]\n.\nWith the deepest respect I have the honour of being your most obedient servant.\nP. Tchaikovsky\nJanuary 8, 1863"
+}

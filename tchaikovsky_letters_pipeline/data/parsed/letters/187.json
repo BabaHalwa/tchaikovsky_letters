@@ -1,0 +1,38 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts",
+    "Telegrams"
+  ],
+  "date_raw": "1/13 April 1870",
+  "first_publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 52–53 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 21 П. И. Чайковский. Забытое и новое (1995), p. 82",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "1/13 April 1870",
+    "Language": "Russian",
+    "Notes": "Telegram Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 52–53 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 21 П. И. Чайковский. Забытое и новое (1995), p. 82",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Ivan Klimenko had telegrammed Tchaikovsky to enquire about Nikolay Rubinstein 's health after he had read a newspaper report that he was gravely ill. ↑ As Klimenko recalled: \"Pyotr Ilyich's humorous threat at the end of the above telegram was due to the fact that I only sent the telegram to him after I had already written to N. D. Kashkin and P. I. Jurgenson ; I still wrote to him later\" — quoted in П. И. Чайковский. Забытое и новое (1995), p. 82.",
+  "original_language": "Russian",
+  "original_text": "Известие ложное. Рубинштейн здоров, кланяется, благодарит. Я сильно обижен. Всем пишешь, а мне нет. Прерываю навсегда дружеские отношения.\nЧайковский",
+  "page_title": "Letter 187",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_187_f99aa85cc6ed.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "187",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_187",
+  "translation_text": "News is false.\nRubinstein\nis well, bows, thanks\n[1]\n. I am very offended. You wrote to everyone but me. I break off our friendship forever\n[2]\n.\nTchaikovsky"
+}

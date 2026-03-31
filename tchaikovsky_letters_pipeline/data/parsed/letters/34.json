@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Aleksandra Tchaikovskaya"
+  ],
+  "addressee_raw": "Aleksandra Tchaikovskaya",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 17 , No. 16)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "13/25 September 1851",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 37",
+  "metadata_raw": {
+    "Addressed to": "Aleksandra Tchaikovskaya",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 17 , No. 16)",
+    "Date": "13/25 September 1851",
+    "Language": "Russian",
+    "Notes": "Postscript to a letter from Ilya Tchaikovsky",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 37",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": "↑ In September, Ilya Tchaikovsky had come to Saint Petersburg from Alapayevsk in order to visit his sons Pyotr and Nikolay , who were attending boarding-schools in the Imperial capital. Ilya spent about three weeks with his sons before returning to the Urals.",
+  "original_language": "Russian",
+  "original_text": "Целую ваши ручки моя прекрасная Мамашинка. Я с Папашичкой веселюсь. Прошу вашего благословления.\nПётр Чайковский",
+  "page_title": "Letter 34",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_34_48c7b2765d5f.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "34",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_34",
+  "translation_text": "I kiss your little hands my beautiful Mamashinka. I'm having fun with Papashichka\n[1]\n. I ask for your blessing.\nPyotr Tchaikovsky"
+}

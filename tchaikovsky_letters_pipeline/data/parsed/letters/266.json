@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 36, л. 40–41)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by 10/22 June 1872",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 180–181 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 281",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 36, л. 40–41)",
+    "Date": "by 10/22 June 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 180–181 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 281",
+    "Where written": "Kamenka"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Модя!\nВ прошлую почту тебе пришло огромное письмо. Так как я и Толя вообразили себе, что адрес написан рукой\nАдамова\n, то решили распечатать, надеясь увидеть какое-ни6удь извещение касательно твоей службы. Но так как оказалось, что мы ошиблись, то Лева торжественно принял письмо под своё хранение, и теперь оно посылается тебе, к немалому моему сожалению, ибо смерть хочется его прочитать.\nЕсли хочешь меня видеть, то помни, что я остаюсь здесь не более, как до 1-гo числа, и потому являйся.\nУ нас здесь хоть и приятно, но грустно.\nМитя\nвсё хворает, и Саша сильно тоскует. Послезавтра ждут Папашу. Всё тебя целуют и просят поскорее ехать в Каменку.\nЛобызаю тебя.\nП. Чайковский",
+  "page_title": "Letter 266",
+  "parse_warnings": [],
+  "place_written_raw": "Kamenka",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_266_5d635bf43b84.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "266",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_266",
+  "translation_text": "Modya\n!\nA huge letter came for you in the last post. Since\nTolya\nand I imagined that the address was written in\nAdamov's\nhandwriting, we decided to open it, hoping to see some sort of notification regarding your service. But as it turned out that we were mistaken, then\nLyova\nsolemnly took the letter into his custody, and it is now being sent to you, to my no little regret, because I was dying to read it.\nIf you want to see me, then remember that I'm staying here until the 1st at the latest, so come before then.\nIt's pleasant here, but sad.\nMitya\nis still poorly, and\nSasha\nis very miserable.\nPapasha\nis expected the day after tomorrow. They all send kisses and ask you to go to\nKamenka\nas soon as possible.\nI kiss you.\nP. Tchaikovsky"
+}

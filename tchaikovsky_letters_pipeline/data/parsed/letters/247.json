@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 8)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1871",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 269",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 8)",
+    "Date": "1871",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 269",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Милый Карлуша! Рубинштейн получил телеграмму от Муромцевой, к[ото]рую при сем прилагаю. Что с ней делать? Ненужно ли телеграфировать Руб[инштейну]? Или ты решишься от его имени послать 200 р[ублей]? Я думаю, что это можно, так как Руб[инштейн] им должен. Лобызаю тебя, милый Карлуша, и твою жену и детей.\nП. Чайковский",
+  "page_title": "Letter 247",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_247_ab519aaab832.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "247",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_247",
+  "translation_text": "Dear\nKarlusha\n!\nRubinstein\n's received a telegram from\nMuromtseva\n, which I'm enclosing. What's to be done about her? Ought I to telegraph\nRubinstein\n? Or will you risk sending 200 rubles under his name? I think this is possible, since\nRubinstein\nowes them. I kiss you, dear\nKarlusha\n, and your wife and children\nP. Tchaikovsky"
+}

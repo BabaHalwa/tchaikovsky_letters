@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 3311)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "November or December 1871 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 270 (\"1871\")",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 3311)",
+    "Date": "November or December 1871 [1]",
+    "Language": "Russian",
+    "Notes": "Autograph formerly in Moscow (Russia): Bakhrushin State Central Theatre Museum",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 270 (\"1871\")",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to 1871 by Karl Albrecht . The staff of Tchaikovsky State Memorial Musical Museum-Reserve have further narrowed the range of possible dates to November or December of that year. ↑ The surname or identity of Mikhail Pavlovich has not been established.",
+  "original_language": "Russian",
+  "original_text": "Карлуша!\nРади Бога, пришли мне 10 р[ублей] сер[ебром].\nП. Чайковский\nА также пришли мне немецкий лексикон, он лежал у тебя на органе. На главное, ради Бога, 10 р[ублей] сер[ебром]. Если у тебя нет, то попроси хоть у Мих[аила] Павловича.\nП. Чайковский",
+  "page_title": "Letter 246a",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_248_ace5ed0fd85a.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "246a",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_248",
+  "translation_text": "Karlusha\n!\nFor God's sake, send me 10 silver rubles.\nP. Tchaikovsky\nAnd also send me the German dictionary you had lying on your organ. But above all, for God's sake, 10 silver rubles. If you don't have it, then at least ask Mikhail Pavlovich\n[2]\n.\nP. Tchaikovsky"
+}

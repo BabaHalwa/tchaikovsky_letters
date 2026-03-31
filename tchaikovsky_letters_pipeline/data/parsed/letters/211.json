@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 36, л. 38–39)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "between 9/21 and 14/26(?) October 1870",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 164 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 236",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 36, л. 38–39)",
+    "Date": "between 9/21 and 14/26(?) October 1870",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 164 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 236",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Tchaikovsky was purchasing warm winter clothing for his brother Modest in Simbirsk . Modest wrote to the composer on 19/31 October 1870 to acknowledge receipt.",
+  "original_language": "Russian",
+  "original_text": "Модька!\nПишу тебе несколько строк, чтобы ты не беспокоился о\nмехе\n. Меня надул подлейшим образом один меховщик; завтра высылается тебе мех, купленный у другого. Все это меня очень мучит. При каждом порыве ветра я мучаюсь, думая о тебе. Целую тебя крепко.\nП. Чайковский",
+  "page_title": "Letter 211",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_211_189be12d2398.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "211",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_211",
+  "translation_text": "Modka\n!\nI'm writing you a few lines so that you won't worry about the\nfurs\n[1]\n. I was swindled in the most dastardly fashion by one of the farriers; tomorrow I'm sending you furs I purchased from another one. This was all very upsetting. With every gust of wind I'm upset thinking about you. I kiss you hard.\nP. Tchaikovsky"
+}

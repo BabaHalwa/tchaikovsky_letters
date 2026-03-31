@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "4/16 February 1872",
+  "first_publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 64 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 275 П. И. Чайковский. Забытое и новое (1995), p. 86",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "4/16 February 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve Written in the form of a humorous poem: We Don't Have Tickets to the Theatre ( TH 379)",
+    "Publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 64 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 275 П. И. Чайковский. Забытое и новое (1995), p. 86",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "В театр билеты нам не взяты,\nИ очень просто, почему;\nТам «Лес» дают. Зачем, о браты,\nВ лесу бродить нам — не пойму?\nУ нас\nсегодня будет вечер.\nТуда, поверь, я устремлюсь,\nКак тянется к Шекспиру\nКетчер\nИли к Индии Святая Русы!\nПриди ж и ты туда, Климена,\nЯ жду тебя к 8-ми часам,\nИ если — да (подла измена!)\nСвой долг я весь тебе отдам.\nП. Ч.",
+  "page_title": "Letter 254",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_254_96acdafbc969.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "254",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_254",
+  "translation_text": "We don't have tickets to the theatre,\nAnd it's very simple why;\n\"The Forest\" is on there. Why, oh brothers,\nShouldn't we wander in the forest?\nWe'll be in for an evening tonight\nBelieve me, I'll be rushing there,\nAs Ketcher is drawn to\nShakespeare\nOr India to Holy Rus!\nCome there as well\nKlimena\nI'll wait for you at 8,\nAnd if you do (shock horror!)\nI'll repay all my debt to you.\nP. T."
+}

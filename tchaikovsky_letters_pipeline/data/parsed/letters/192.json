@@ -1,0 +1,38 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 24)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts",
+    "Telegrams"
+  ],
+  "date_raw": "15/27 May 1870",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 58 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 217 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 153",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 24)",
+    "Date": "15/27 May 1870",
+    "Language": "Russian",
+    "Notes": "Telegram",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 58 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 217 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 153",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Tchaikovsky seems to have sent this telegram in response to a letter from Balakirev which has not survived. In a letter to Tchaikovsky written the previous year, on 31 March/12 April 1869, Balakirev had said that he was going to send Nikolay Rubinstein the baton which Berlioz had given him as a present in February 1868 at the end of his second visit to Russia. Balakirev wanted Rubinstein to use this baton when conducting Berlioz 's Requiem at a special concert in Moscow in memory of the recently deceased French master. See this earlier letter of Balakirev 's in Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 131–132. During his short stay in Saint Petersburg from 18/30 May to 21 May/2 June 1870 before departing abroad, Tchaikovsky returned Berlioz 's baton to Balakirev .",
+  "original_language": "Russian",
+  "original_text": "Выезжаю воскресенье. Привезу всё что требуете и палочку Берлиоза.\nП. Чайковский",
+  "page_title": "Letter 192",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_192_4c8471fe7479.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "192",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_192",
+  "translation_text": "Am leaving Sunday. Will bring everything you ask for including\nBerlioz\n's baton\n[1]\n.\nP. Tchaikovsky"
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Frederika Dürbach"
+  ],
+  "addressee_raw": "Frederika Dürbach",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 2, л. 1–2)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1848",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 4",
+  "metadata_raw": {
+    "Addressed to": "Frederika Dürbach",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 2, л. 1–2)",
+    "Date": "1848",
+    "Language": "French",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 4",
+    "Where written": "Votkinsk"
+  },
+  "notes": "↑ This letter has not survived.",
+  "original_language": "French",
+  "original_text": "Mademoiselle!\nQuolque je ne vous ne connait pas vrément, mais je vous ecrit une lettre parceque vous étes la soeur de Mademoiselle Fanny. J'ai écrit une lettre à Mademoiselle Adel l'ami de Mademoiselle Fanny. Je connait votre nom Frédérique votre familie Durbach.\nMademoiselle veut vous ecrire des verses sur ma Patrie.\nAdieu Mademoiselle,\nPierre de Tchaikowsky",
+  "page_title": "Letter 2",
+  "parse_warnings": [],
+  "place_written_raw": "Votkinsk",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\Letter_2_306629119db8e3b0.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "2",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/Letter_2",
+  "translation_text": "Mademoiselle!\nAlthough I do not know you personally, I am writing you a letter because you are Mademoiselle\nFanny\n's sister. I have written a letter to Miss Adele\n[1]\n, a friend of Mademoiselle\nFanny\n. I know your name is Frédérique, your family Durbach.\nMademoiselle, would you like to write verses about my homeland?\nGoodbye Mademoiselle,\nPierre de Tschaikowsky"
+}

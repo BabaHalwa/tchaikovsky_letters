@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1437)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "early/mid-December 1869",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 193",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1437)",
+    "Date": "early/mid-December 1869",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 193",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Милый Моденька!\nПодатель сего, знакомый тебе\nП. П. Оконешняков\nнепременно желал тебя видеть. Я кстати посылаю тебе 8 рубл[ей] на пряники; к праздникам пришлю ещё. Завтра я напишу тебе ещё письмо, где нужно тебе нечто сказать.\nП. Чайковский",
+  "page_title": "Letter 166",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_166_e5707aca9ef8.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "166",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_166",
+  "translation_text": "Dear\nModenka\n!\nThe bearer of this,\nP. P. Okoneshnyakov\n, is known to you, and certainly wishes to see you. By the way, I'm sending you 8 rubles for the gingerbread; I'll send more for the holidays. Tomorrow I'll write you another letter, where I need to tell you something.\nP. Tchaikovsky"
+}

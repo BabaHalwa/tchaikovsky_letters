@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Aleksandra Tchaikovskaya"
+  ],
+  "addressee_raw": "Aleksandra Tchaikovskaya",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 17 , No. 16)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "21 September/3 October 1851",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 38 (incomplete) Неизвестный Чайковский (2009), p. 167",
+  "metadata_raw": {
+    "Addressed to": "Aleksandra Tchaikovskaya",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 17 , No. 16)",
+    "Date": "21 September/3 October 1851",
+    "Language": "Russian",
+    "Notes": "Postscript to a letter from Ilya Tchaikovsky",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 38 (incomplete) Неизвестный Чайковский (2009), p. 167",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Милая Мамашечка, целую Ваши прелестные ручки и пальчики и всё-всё.\nП. Ч.",
+  "page_title": "Letter 35",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_35_570a102bfa60.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "35",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_35",
+  "translation_text": "Dear Mamashechka, I kiss your pretty hands and fingers and everything.\nP. T."
+}

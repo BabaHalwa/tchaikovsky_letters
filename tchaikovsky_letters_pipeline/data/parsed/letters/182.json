@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "late February/early March 1870",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 145–146 (\"early March\") П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 206",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "late February/early March 1870",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 145–146 (\"early March\") П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 206",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Пишу тебе эти несколько строк для успокоения своей совести. Я тебе в последнем письме обещал прислать маленькую субсидию, — но обстоятельство сложились так, что я не мог этого сделать, и, вероятно, пришлю тебе некоторую сумму дней через 5. Ты, бессовестный, меня совсем забыл, уж с месяц ничего, не пишешь. Целую тебя бессчётное число раз. Ты не поверишь, как мне совестно, что я так подло поступаю с тобой, — оставляю тебя в критическом положении, без помощи. Прости голубчик мой.\nСейчас ужинал с Мещерским, говорили о тебе.",
+  "page_title": "Letter 182",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_182_3225c84c95f3.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "182",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_182",
+  "translation_text": "I'm writing these few lines to you to ease my conscience. In my last letter I promised to send you a small subsidy — but circumstances have been such that I couldn't do this, and I'll probably send you some amount in 5 days. You, unconscionably, have utterly forgotten me, and haven't written anything for a month. I kiss you countless times. You won't believe how ashamed I am for treating you so meanly — leaving you in a critical situation without assistance. Forgive me, my golubchik.\nI've just had supper with Meshchersky — we talked about you."
+}

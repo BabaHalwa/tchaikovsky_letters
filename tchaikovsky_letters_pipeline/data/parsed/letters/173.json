@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 35–36)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "late December 1869/early January 1870 [1]",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 54 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 198 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 150 (dated \"last days of December 1869\")",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 35–36)",
+    "Date": "late December 1869/early January 1870 [1]",
+    "Language": "Russian",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 54 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 198 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 150 (dated \"last days of December 1869\")",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ This letter has been approximately dated according to other letters from the period. ↑ Among the works which Balakirev had proposed to include in the Russian Musical Society concert that he had been invited to conduct in Moscow in January 1870 were Rimsky-Korsakov 's Serbian Fantasy and his own Overture on Czech Themes . Balakirev did come to Moscow at the start of the new year, but he was unable to conduct the scheduled concert because he had to return to Saint Petersburg to fulfil another engagement.",
+  "original_language": "Russian",
+  "original_text": "Мой милый друг!\nВо-первых, поздравляю Вас с Новым годом, а во-вторых, по просьбе Рубинштейна уведомляю Вас, что концерт уже объявлен на 9-е число, а потому он просит Вас поскорее уведомить, когда Вас ожидать. «Сербскую фантазию» и Увертюру на чешские темы привезите с собой, — их у нас нет.\nОбнимаю Вас.\nП. Чайковский",
+  "page_title": "Letter 173",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_173_76b453fb87de.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "173",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_173",
+  "translation_text": "My dear friend!\nFirst of all, Happy New Year! Secondly,\nRubinstein\nhas requested me to inform you that the concert has already been announced for the 9th, and so he would like you to let us know as quickly as possible when we should be expecting you. Please bring the\nSerbian Fantasy\nand the\nOverture on Czech Themes\nwith you—we don't have them here\n[2]\n.\nI embrace you.\nP. Tchaikovsky"
+}

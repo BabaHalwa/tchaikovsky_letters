@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Vasily Bessel"
+  ],
+  "addressee_raw": "Vasily Bessel",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 42, No. 223)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "2/14 January 1873",
+  "first_publication": "К новым берегам (1923), No. 2, p. 45–46 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 296",
+  "metadata_raw": {
+    "Addressed to": "Vasily Bessel",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 42, No. 223)",
+    "Date": "2/14 January 1873",
+    "Language": "Russian",
+    "Publication": "К новым берегам (1923), No. 2, p. 45–46 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 296",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Любезный Василий Васильевич!\nЖивя в Москве, я поставлен в невозможность принимать личное участие в делах, касающихся постановки моей оперы «Опричник», а потому прошу тебя заменять меня во всех случаях, где это окажется нужным.\nПреданный тебе,\nП. Чайковский\nМосква\n, 2-го января 1873 г[ода]\nМорозова —\nЛеонова\n(Платонова).\nНаташа —\nМеньшикова\n.\nАндрей —\nОрлов\n(Коммисаржев[ский]).\nВязьминский\n—\nСарьотти.\nБасманов\n—\nКрутикова\n.\nЗахарьевна\n—\nЗубынина\n.\nЖемчужный\n—\nСоболев\n.\n(Танцы 4 действ[ия] для мужчин и женщин).",
+  "page_title": "Letter 284",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_284_f94516154ded.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "284",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_284",
+  "translation_text": "Most gracious\nVasily Vasilyevich\n!\nLiving in\nMoscow\n, it is impossible for me to be personally involved in matters relating to the production of my opera \"\nThe Oprichnik\n\", and therefore I ask you to stand in for me whenever it turns out to be necessary.\nYour devoted,\nP. Tchaikovsky\nMoscow\n, 2nd January 1873\nMorozova —\nLeonova\n(Platonova).\nNatasha —\nMenshikova\n.\nAndrey —\nOrlov\n(\nKommisarzhevsky\n).\nVyazminsky\n—\nSarotti\n.\nBasmanov\n—\nKrutikova\n.\nZakharyevna\n—\nZubynina\n.\nZhemchuzhny\n—\nSobolev\n.\n(The Act 4 dances are for men and women.)"
+}

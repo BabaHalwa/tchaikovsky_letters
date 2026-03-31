@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Ilya Tchaikovsky"
+  ],
+  "addressee_raw": "Ilya Tchaikovsky",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 33, л. 101)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "8/20 May 1872",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 180 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 277",
+  "metadata_raw": {
+    "Addressed to": "Ilya Tchaikovsky",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 33, л. 101)",
+    "Date": "8/20 May 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 180 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 277",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ This letter from Avdotya Bakhireva , the former governess of Anatoly and Modest Tchaikovsky , has not survived. ↑ A light-hearted reference to Yelizaveta Tchaikovskaya , whom he also called \"Dumpling\". ↑ Tchaikovsky left for Kamenka on 31 May/12 June and remained there until 2/14 July 1872.",
+  "original_language": "Russian",
+  "original_text": "Москва\n8 мая\n1872 г[ода]\nДорогой мой Илья Петрович!\nСтрастно Вас любящий сын Ваш\nПётр\n, узнав (из письма Авдотьи Яковлевны), что Вы собираетесь из Питера на юг, пришёл в неописанный восторг, ибо очень по Вас соскучился и просит Вас дать ему знать, когда Вы изволите выезжать вместе с Вашей пухлой и милой супругой. Он желал бы с Вами провесть в Москве хоть денёчек. Он также надеется вместе с Вами пожить в\nКаменке\n. Итак, ответьте несколько слов Вашему страстно любящему Вас Петру, который при сем случае мысленно целует Вашу ручку, а также обнимает пухлую Пышку.\nСын Ваш,\nПётр Чайковский",
+  "page_title": "Letter 257",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_257_5acab11795c3.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "257",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_257",
+  "translation_text": "Moscow\n8 May\n1872\nMy dear\nIlya Petrovich\n!\nYour son\nPyotr\n, who adores you terribly, has learned (from Avdotiya Yakovlevna's letter)\n[1]\nthat you are travelling south from\nPiter\n; this has caused him indescribable happiness, because he misses you very much, and asks you to let him know when you will be leaving with your sweet and roly-poly wife\n[2]\n. He should like to spend a day or two with you in\nMoscow\n, and also hopes to stay with you at\nKamenka\n[3]\n. Therefore send a few words of reply to your terribly adoring son Pyotr, who henceforth in spirit kisses your hands, and also hugs roly-poly\nDumpling\n.\nYour son,\nPyotr Tchaikovsky"
+}

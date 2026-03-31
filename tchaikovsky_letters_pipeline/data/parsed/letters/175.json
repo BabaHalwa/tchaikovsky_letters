@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 2) [view ]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "December 1869 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 199",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 2) [view ]",
+    "Date": "December 1869 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 199",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to December 1869 by Karl Albrecht .",
+  "original_language": "Russian",
+  "original_text": "Карлуша! Я ничего не могу сделать; у Бегичева не бываю. Пускай возьмут в бель-этаже; денег у них куры не клюют.\nП. Чайковский",
+  "page_title": "Letter 175",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_175_5508ea43bdf4.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "175",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_175",
+  "translation_text": "Karlusha\n! There's nothing I can do; I'm not at\nBegichev\n's. Let's take the bel étage; I don't have money to burn.\nP. Tchaikovsky"
+}

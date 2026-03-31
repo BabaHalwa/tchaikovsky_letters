@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2150)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1872 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 295",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2150)",
+    "Date": "1872 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 295",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to the year 1872 by the notepaper.",
+  "original_language": "Russian",
+  "original_text": "Петруша!\nПришли, ради Бога, хоть что-нибудь, т. е. 5 или 10 р[ублей] сер[ебром]. Извини, что надоедаю. Нельзя ли устроить завтра у тебя или у меня\nералашик\n.\nП. Чайковский",
+  "page_title": "Letter 283",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_283_9f14ead32044.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "283",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_283",
+  "translation_text": "Petrusha\n!\nFor God's sake, send me anything from 5 to 10 silver rubles. I'm sorry for bothering you. Won't you have a little\npie\ntomorrow at yours or mine?\nP. Tchaikovsky"
+}

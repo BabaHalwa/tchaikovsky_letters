@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by June 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "by June 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Климена! Я нездоров, приходи ко мне; если Кашкин, паче чаяния, дома, то и его приведи.\nП. Ч.",
+  "page_title": "Letter 262",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_262_10cf5c6b4029.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "262",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_262",
+  "translation_text": "Klimena\n! I'm unwell, come to see me; in the unlikely event that\nKashkin\nis home, then bring him too.\nP. T."
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 39–40)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "between 10/22 and 14/26 May 1870 [1]",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 58 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 216–217  (\"between 10 and 15 May 1870\") Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 153",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 39–40)",
+    "Date": "between 10/22 and 14/26 May 1870 [1]",
+    "Language": "Russian",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 58 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 216–217  (\"between 10 and 15 May 1870\") Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 153",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ This undated letter was written no earlier than 10/22 May 1870 (the earliest date on which Tchaikovsky could have received Balakirev 's letter written the previous day, to which he refers), and before Tchaikovsky's telegram of 15/27 May 1870 ( Letter 192 ). ↑ During his short stay in Saint Petersburg from 18/30 May to 21 May/2 June 1870, Tchaikovsky had frequent cordial meetings with Balakirev 's circle. ↑ In his letter to Tchaikovsky of 9/21 May 1870, Balakirev had spoken of his intention to organize a popular concert of the Free Music School in Saint Petersburg on 24 May/5 June, in which he wanted to include the Dances of the Chambermaids from Tchaikovsky's opera The Voyevoda . Balakirev asked Tchaikovsky if he could arrange for additional copies to be made of the orchestral parts for the Dances and have them sent to Saint Petersburg as soon as possible. In his letter, Balakirev also mentioned that he and his circle (that is, the \"Mighty Handful\") had been playing through the score of the overture-fantasia Romeo and Juliet at all of their meetings, and that they were delighted by many things in this work. See Balakirev 's letter in Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 152–153. ↑ Unfortunately, Balakirev 's plans for a popular concert of the Free Music School did not work out in the end due to organizational difficulties. See also Tchaikovsky's Letter 193 to Nikolay Rubinstein , 18/30 May 1870.",
+  "original_language": "Russian",
+  "original_text": "Милый друг!\nНе пишу Вам много, ибо 17 или 18 числа буду проездом в Питере; я еду на часть лета за границу. Поручение Ваше будет исполнено в точности; очень, очень благодарю Вас за то, что вспомнили обо мне; а уж что я желаю Вам полного успеха, в этом Вы не сомневайтесь. Будьте здоровы и покойны; концерт, я уверен, удастся.\nИтак, до свидания, голубчик.\nП. Чайковский",
+  "page_title": "Letter 191",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_191_34953350cf83.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "191",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_191",
+  "translation_text": "Dear friend!\nI am writing just briefly, because on the 17th or 18th I will be stopping over in\nPiter\n(I am going abroad for part of the summer)\n[2]\n. Your request will be carried out exactly as you stated. I am very, very grateful to you for having thought about me. You can be in no doubt of course that I wish you a complete success\n[3]\n. Bless you and don't worry: I am sure that the concert will be successful\n[4]\n.\nAnd so, until we meet, golubchik.\nP. Tchaikovsky"
+}

@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "7/19 December 1872",
+  "first_publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 68 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 291",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "7/19 December 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "Мои воспоминания о Петре Ильиче Чайковском (1908), p. 68 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 291",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Ivan Klimenko 's letter has not survived. ↑ The composer rented an apartment at the Kazakov House on 46 Kudrinskaya Square from September 1872 until November 1873. ↑ The premiere of Tchaikovsky's Symphony No. 2 was originally scheduled for a Russian Musical Society concert on 11/23 January 1873, but was postponed because of the death of the Grand Duchess Yelena Pavlovna , who had been the patron of the RMS. Ivan Klimenko was not present at the rescheduled concert on 26 January/7 February 1873, where the symphony was conducted by Nikolay Rubinstein .",
+  "original_language": "Russian",
+  "original_text": "7 декабря 1872 г[ода]\nКлименочка! За твоё милое письмо благодарю, но не пишу тебе, ибо лень смертная, которую оттого преодолеть не могу, что из достоверных источников знаю, что ты к праздникам будешь в Москве. Остановиться можешь у меня со всеми удобствами.\nАдрес: на\nКудринскй площади, против фонтана, в д[оме] Казакова (у мучной лавки)\n. Вероятно, на праздниках будет исполнена моя симфония, а потому не опаздывай, дабы доставить мне своим присутствием при исполнении оной удовольствие.\nП. Ч.",
+  "page_title": "Letter 278",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_278_d36c3a223313.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "278",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_278",
+  "translation_text": "7 December 1872\nKlimenochka\n! I thank you for your dear letter\n[1]\n, but I haven't written to you because there's no getting away from the fact that I'm as lazy as the dead, and I know from reliable sources that you'll be in\nMoscow\nover the holidays. You can stay with me and all my facilities.\nThe address: on\nKudrinskaya Square, opposite the fountain, in the Kazakov House (with a butcher's shop)\n[2]\n. It's likely that my symphony will be performed over the holidays, so don't be late and allow me the pleasure of your presence at the performance\n[3]\n.\nP. T."
+}

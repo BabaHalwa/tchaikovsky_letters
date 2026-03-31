@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 11–12)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "between 16/28 February and 22 February/6 March 1869 [1]",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 23 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 157 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 125 (\"between 15 and 22 February 1869\")",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 11–12)",
+    "Date": "between 16/28 February and 22 February/6 March 1869 [1]",
+    "Language": "Russian",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 23 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 157 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 125 (\"between 15 and 22 February 1869\")",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ This letter is dated between 16/28 February and 22 February/6 March on the following basis: the score of the symphonic fantasia Fatum was sent to Saint Petersburg after its first performance in Moscow on 15/27 February 1869. In a letter to Nikolay Rubinstein on 23 February/7 March 1869, Mily Balakirev confirmed that he had received the score (see: М. А. Балакирев. Переписка с Н. Г. Рубинштейном и М. П. Беляевым ( Moscow , 1956), p. 26). ↑ The symphonic fantasia Fatum (published posthumously as Op. 77).",
+  "original_language": "Russian",
+  "original_text": "Добрейший Милий Алексеевич!\nПосылаю Вам мою Фантазию. Если Вы найдёте возможным сыграть её в каком-нибудь концерте (разумеется, не иначе, как под Вашим управлением), то доставите мне большое удовольствие.\nЭту вещь я хотел бы посвятить Вам, но для того мне нужно сначала знать, что она Вам не безусловно не нравится.\nТороплюсь ужасно; виноват, что пишу мало.\nКланяйтесь крепко Н. А. Корс[акову].\nП. Чайковский",
+  "page_title": "Letter 132",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_132_3855e86f6f57.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "132",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_132",
+  "translation_text": "Most kind\nMily Alekseyevich\n!\nI am sending you my Fantasia\n[2]\n. If you think it is possible to have it performed at a concert (it goes without saying that the concert must be one conducted by you), then you would give me great pleasure.\nI would like to dedicate this piece to you, but for that I first need to be sure that you do not dislike it altogether.\nI am in an awful hurry. I apologize for writing so little.\nGive\nN. A. Korsakov\nmy warm regards.\nP. Tchaikovsky"
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Stepan Gedeonov"
+  ],
+  "addressee_raw": "Stepan Gedeonov",
+  "autograph_location": "Saint Petersburg (Russia): Russian State Historical Archive (ф. 497, оп. 2, д. 23068)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "4/16 May 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том XVII (1981), p. 213",
+  "metadata_raw": {
+    "Addressed to": "Stepan Gedeonov",
+    "Autograph Location": "Saint Petersburg (Russia): Russian State Historical Archive (ф. 497, оп. 2, д. 23068)",
+    "Date": "4/16 May 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том XVII (1981), p. 213",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Tchaikovsky mistakenly addressed Gedeonov as \"Stepen Stepanovich\" instead of \"Stepan Aleksandovich\" here.",
+  "original_language": "Russian",
+  "original_text": "Милостивый государь!\nСтепан\nСтепанович\n!\nЯ только что окончил четырёхактную оперу «\nОпричник\n», полная партитура которой отсылается в Петербург для представления в императорскую Дирекцию. Горячо желая, чтобы опера была удостоена постановки на сцене Мариинского театра, я осмеливаюсь почтительнейше просить Ваше превосходительство отнестись благосклонно к произведению, которое есть плод добросовестного и упорного двухлетнего труда.\nПримите уверение в глубоком уважении, с которым имею честь быть покорным слугою Вашего превосходительства.\nП. Чайковский",
+  "page_title": "Letter 254a",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_254a_6d3ebf070bee.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "254a",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_254a",
+  "translation_text": "Gracious Sir!\nStepan\nStepanovich\n!\n[1]\nI have just completed a four-act opera \"\nThe Oprichnik\n\", the complete full score of which I have sent to\nPetersburg\nfor presentation to the Imperial Directorate. It is my fervent wish that the opera be honoured with a production on the stage of the Mariinsky Theatre, and I venture to respectfully request that Your Excellency looks favourably upon the work, which is the fruit two years of conscientious and sustained labour.\nPlease accept the assurance of the deep respect which which I have the honour to be Your Excellency's humble servant.\nP. Tchaikovsky"
+}

@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "mid/late February 1871",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 169 (\"late January\") П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 252–253",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "mid/late February 1871",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 169 (\"late January\") П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 252–253",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Толя!\nНа твоё столь же краткое, сколь и глупое письмо отвечаю столь же кратко, но далеко не столь глупо. Никогда я не буду хлопотать о глупостях, к[ото]рые только под пьяную руку могли тебе влезть в голову. В Москве тебе служить выгоднее; ты сам это понимал и желал, и это будет. Если хочешь, чтоб я писал тебе обстоятельнее, то сам пиши обстоятельно.\nС нетерпением жду свиданья с тобой, ибо не скрою, что буду смертельно рад облобызать тебя. Прощай, изменчивая, бесхарактерная, но очень любезная сердцу дрянь.",
+  "page_title": "Letter 230",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_230_25ab6973cdc6.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "230",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_230",
+  "translation_text": "Tolya\n!\nI'm answering your letter, which is as brief as it is stupid, just as briefly but far a stupidly. I'll never bother about nonsense that could only have entered your head with a drink in your hand. It's more advantageous for you to serve in\nMoscow\n; you yourself understood and wanted this, and it will happen. If you want me to write in more detail, then write in detail yourself.\nI'm looking forward to meeting you, because I won't hide the fact that I'm dying to kiss you. Farewell, you fickle, spineless, but most kind-hearted numbskull."
+}

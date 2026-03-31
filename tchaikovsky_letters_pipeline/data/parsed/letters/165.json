@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "7/19 December 1869",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 140–141 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 193",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "7/19 December 1869",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 140–141 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 193",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "7 декабря 1869\nТоля!\nВремя такое сумасшедшее, что не нахожу возможности писать тебе подробно; посылаю тебе письмо Мещерского к сведению и исполнению его советов.\nВчера у нас был пир в течение целого дня; утром катание за город, обед и бал. Устал страшно.\nЦелую тебя. Получил ли ты письмо и 15 руб[лей] сер[ебром]?",
+  "page_title": "Letter 165",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_165_be2ffef34310.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "165",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_165",
+  "translation_text": "7 December 1869\nTolya\n!\nThis is such a mad time that I can't find the chance to write to you in detail; I'm sending you a letter from Meshchersky for your information and to act on his advice.\nYesterday we had a banquet lasting a whole day; in the morning there was skating out of town, then lunch and a ball. I'm awfully tired.\nI kiss you. Did you receive the letter and 15 silver rubles?"
+}

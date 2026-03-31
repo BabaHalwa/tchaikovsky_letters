@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 108)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "August or September 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 285",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 108)",
+    "Date": "August or September 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 285",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Прошу подателю сей записки выдавать принадлежащие мне вещи, находящиеся в Консерватории.\nП. Чайковский",
+  "page_title": "Letter 272",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_272_a076135f9810.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "272",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_272",
+  "translation_text": "I request the bearer of this note to release the items found in the Conservatory belonging to me.\nP. Tchaikovsky"
+}

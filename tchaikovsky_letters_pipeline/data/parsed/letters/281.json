@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Nikolay Rubinstein",
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Nikolay Rubinstein and Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 81)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1872 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 294",
+  "metadata_raw": {
+    "Addressed to": "Nikolay Rubinstein and Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 81)",
+    "Date": "1872 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 294",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to the year 1872 by Karl Albrecht . The date of the Russian Musical Society concert and the identity of Tchaikovsky's guest are both unknown.",
+  "original_language": "Russian",
+  "original_text": "Николай Григорьевич!\nили Карл Карлович!\nРади Бога, пришли мне контрамарку на сегодняшний концерт. Клянусь, что это для очень бедной девушки.\nП. Чайковский",
+  "page_title": "Letter 281",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_281_ab81cfc82fbd.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "281",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_281",
+  "translation_text": "Nikolay Grigoryevich\n!\nor\nKarl Karlovich\n!\nFor God's sake, send me a pass for today's concert. I swear that this is for a very poor young lady.\nP. Tchaikovsky"
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1441)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "early/mid-September 1869",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 169",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1441)",
+    "Date": "early/mid-September 1869",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 169",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Модест! Я приехал сюда на 2 дня с Володей. Приходи в 5 часов к нам; пойдём обедать вместе.\nП. Чайковский\nПриходи к Володе: близ Аничкина моста, в доме М. В. Бегичевой, около Английского клуба, в кв[артире] управляющего.",
+  "page_title": "Letter 147",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_147_61ba29476960.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "147",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_147",
+  "translation_text": "Modest\n. I've come here for 2 days with\nVolodya\n. Come to us at 5 o'clock; we'll go out for dinner together.\nP. Tchaikovsky\nCome to\nVolodya\n's: by the Anichkin Bridge, M. V. Begicheva's house, near the English Club, in the manager's apartment."
+}

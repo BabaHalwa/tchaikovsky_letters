@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by June 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 278",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "by June 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 278",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Зодчий! Лицедейка и мусикийская певунья приказала предупредить, что сегодня не будет дома, но очень просит быть у ней завтра. Итак, будем с тобой у ней завтра; если же нет, то есть, если не можешь, то дай знать. Впрочем, ты меня застанешь сегодня дома, если желаешь видеть, дабы уговориться.\nМусикиец",
+  "page_title": "Letter 259",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_259_17ded2911531.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "259",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_259",
+  "translation_text": "Architect! The actress and singer of music instructs me to warn that she will not be at home today, but urges you to be with her tomorrow. Thus, you and I shall be visit her tomorrow; unless, that is, you cannot, then let me know. Anyway, you will find me at home today, if you want to see me to make arrangements.\nMusician"
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2149)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by June 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2149)",
+    "Date": "by June 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Любезный Пётр!\nПриходи ко мне сегодня вечером для ералаша с Клименкой и Кашкиным. Отвечай, будешь ли?\nП. Чайковский",
+  "page_title": "Letter 263",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_263_ecfbe1098b1b.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "263",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_263",
+  "translation_text": "Gracious\nPyotr\n!\nCan you visit me this evening for pie with\nKlimenko\nand\nKashkin\n?\nP. Tchaikovsky"
+}

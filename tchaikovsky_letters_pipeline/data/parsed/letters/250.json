@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2132a)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "2/14 January 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 272",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2132a)",
+    "Date": "2/14 January 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 272",
+    "Where written": "Nice"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Ницца\n14/2 января 1872 г[ода]\nТвоё письмо меня очень удивило и огорчило. Дело в том, что вряд ли я найду возможным проехать через Лейпциг; да, наконец, если б и поехать туда, то что я узнаю? Рукопись я перечитывал тщательно, и если есть недосмотры, то настолько неважные, что не только Губерт и Кашкин, но даже Гиппиус может их исправить. Итак, или постарайся обойтись без меня, или же жди моего возвращения, имеющего быть конце текущего месяца. Последнее было бы досадно, ибо опять будет затяжка.\nКланяйся Софье Ивановне. Погода здесь стоит превосходная. Прощай.\nП. Чайковский",
+  "page_title": "Letter 250",
+  "parse_warnings": [],
+  "place_written_raw": "Nice",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_250_712f7dd360cd.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "250",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_250",
+  "translation_text": "Nice\n14/2 January 1872\nYour letter to me was very surprising and upsetting. As a matter of fact, it's hardly possible for me to travel via\nLeipzig\n; and if I were to go there, then what do I know? I read the manuscript most thoroughly, and if there are oversights, then they are so unimportant that not only\nHubert\nand\nKashkin\n, but even\nHippius\ncouldn't fix them. So you should either manage without me, or wait for my return, which has to be by the end of the current month. The latter would be unfortunate, because it will tie me down again.\nI bow to\nSofya Ivanovna\n. The weather here is excellent. Goodbye.\nP. Tchaikovsky"
+}

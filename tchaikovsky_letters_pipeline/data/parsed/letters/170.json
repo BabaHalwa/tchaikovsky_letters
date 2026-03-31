@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 31–32)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "20 December 1869/1 January 1870",
+  "first_publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 53 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 197 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 149",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 11, л. 31–32)",
+    "Date": "20 December 1869/1 January 1870",
+    "Language": "Russian",
+    "Publication": "Переписка М. А. Балакирева и П. И. Чайковского (1868-1891) [1912], p. 53 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 197 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 149",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ This letter refers to the plans for a Russian Musical Society concert in Moscow at which Balakirev would conduct. Balakirev had hoped that Nikolay Rubinstein would appear as a soloist at this concert. The date eventually chosen was 9/21 January 1870, but it was then postponed until 16/28 January. However, as a Free Music School concert to raise funds for the Slavic Benevolent Committee was due to take in place in Saint Petersburg on 15/27 January, and Balakirev had agreed to conduct at that concert, he could not stay in Moscow , and the concert there on 16/28 January went ahead without his participation. ↑ The first version of Romeo and Juliet ( TH 42).",
+  "original_language": "Russian",
+  "original_text": "20 декабря 1869 г[ода]\nПишу Вам несколько строк по поручению Н. Рубинштейна. Он желает наверно знать, когда Вы будете. Назначьте одно из следующих чисел: 2-е, 9-ое, 16-ое, 22-ое, т. е. по пятницам. Играть в Вашем концерте он никак не может, так как\nЛауб\nобиделся бы ужасно. Хоры готовы. Ответ ему нужен как можно скорее.\nПрощайте, голубчик; увертюра моя переписывается.\nП. Чайковский",
+  "page_title": "Letter 170",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_170_b9f11b7cbc6b.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "170",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_170",
+  "translation_text": "20 December 1869\nI am writing you a few lines at the request of\nN. Rubinstein\n. He wants to know for sure when you will be here. Please could you fix one of the following dates: 2nd, 9th, 16th, 22nd, i.e. these are all Fridays. There is just no way that he can play in your concert, because\nLaub\nwould feel terribly offended. The choruses are ready. He needs a reply as soon as possible\n[1]\n.\nGoodbye, golubchik. My overture\n[2]\nis in the process of being copied.\nP. Tchaikovsky"
+}

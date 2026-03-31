@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "between 8/20 and 10/22 May 1869",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 126–127 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 164",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "between 8/20 and 10/22 May 1869",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 126–127 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 164",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Любезный Толенька!\nОставьте до моего приезда дела в том положении, в каком они теперь находятся. Киевом пренебрегать не следует, а Москва будет нами покорена, и Вы в неё въедете из Киева победителем осенью.\nКланяйтесь Папеньке, Моденьке и всем тётенькам и дяденькам, а также Лизав[ете] Михайловне.",
+  "page_title": "Letter 140",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_140_05ce54e2d5b4.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "140",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_140",
+  "translation_text": "Gracious\nTolenka\n!\nLeave matters where they are for now until my arrival.\nKiev\nought not to be neglected, although we shall prevail in\nMoscow\n, and in the autumn you'll arrive triumphant from\nKiev\n.\nBow to\nPapenka\n,\nModenka\nand all the aunts and uncles, as well as\nLizaveta Mikhaylovna\n."
+}

@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Eduard Nápravník"
+  ],
+  "addressee_raw": "Eduard Nápravník",
+  "autograph_location": "Saint Petersburg (Russia): Saint Petersburg State Museum of Theatre and Music (Гик 17195/2)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "4/16 May 1872",
+  "first_publication": "Жизнь Петра Ильича Чайковского, том 1 (1900), p. 377 Чайковский. Воспоминания и письма (1924), p. 105–106 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 276",
+  "metadata_raw": {
+    "Addressed to": "Eduard Nápravník",
+    "Autograph Location": "Saint Petersburg (Russia): Saint Petersburg State Museum of Theatre and Music (Гик 17195/2)",
+    "Date": "4/16 May 1872",
+    "Language": "Russian",
+    "Publication": "Жизнь Петра Ильича Чайковского, том 1 (1900), p. 377 Чайковский. Воспоминания и письма (1924), p. 105–106 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 276",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Tchaikovsky completed the full score of his third opera, The Oprichnik , on 20 March/1 April 1872. His previous opera, Undina (1869), had been rejected for performance by the Directorate of the Imperial Theatres in Saint Petersburg .",
+  "original_language": "Russian",
+  "original_text": "Москва\n4-го мая 1872 г[ода]\nМилостивый государь\nЯ отсылаю завтра в Петербург партитуру моей оперы «\nОпричник\n». Позвольте попросить Вас отнестись благосклонно к этому произведению и оказать Ваше могущественное содействие к принятию её для постановки.\nИмею честь быть Вашим покорнейшим слугой.\nП. Чайковский",
+  "page_title": "Letter 255",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_255_a08cca074f15.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "255",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_255",
+  "translation_text": "Moscow\n4th May 1872\nGracious Sir!\nTomorrow I am submitting the full score of my opera \"\nThe Oprichnik\n\" to\nPetersburg\n[1]\n. Permit me to ask you to look favourably upon this work, and to provide your utmost assistance in promoting it for performance.\nI have the honour to be your most humble servant.\nP. Tchaikovsky"
+}

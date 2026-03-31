@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 7)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "November or December 1871 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 269",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 7)",
+    "Date": "November or December 1871 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 269",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to 1871 by Karl Albrecht . ↑ In 1871, Tchaikovsky had four articles published in the Contemporary Chronicle (Современная летопись), between 15 November and 15 December [O.S.] .",
+  "original_language": "Russian",
+  "original_text": "Милый Карлуша! Пришли мне, пожалуйста, 10 рублей; если ты этого не сделаешь, то в следующем № «Совр[еменной] Летописи» я тебя обругаю на чем свет стоит. А впрочем, я тебя очень люблю и уважаю.\nП. Чайковский",
+  "page_title": "Letter 246",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_246_56571730c1dd.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "246",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_246",
+  "translation_text": "Dear\nKarlusha\n! Please, send me 10 rubles; if you don't do this, then I'll damn you to hell in the next number of \"Contemporary Chronicle\"\n[2]\n. Oh and by the way, I love and respect you very much.\nP. Tchaikovsky"
+}

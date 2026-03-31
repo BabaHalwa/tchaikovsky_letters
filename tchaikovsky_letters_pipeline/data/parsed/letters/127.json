@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Modest Tchaikovsky"
+  ],
+  "addressee_raw": "Modest Tchaikovsky",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1439)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1868",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 152",
+  "metadata_raw": {
+    "Addressed to": "Modest Tchaikovsky",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 1439)",
+    "Date": "1868",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 152",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Модя! Прости ради Бога! У меня от стыда перед тобой руки трясутся — но злой\nFatum\nменя преследует, — денег нет. Не более как через неделю пришлю тебе остальное. Пишу наскоро в классе. Отчего не пишешь? Целую крепко Папашу, Лиз[авету] Мих[айловну] и тебя.",
+  "page_title": "Letter 127",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_127_f70f4bd00b74.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "127",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_127",
+  "translation_text": "Modya\n! For God's sake forgive me! I'm shamefaced before you with trembling hands, but the malevolent\nFatum\nis persecuting me — there's no money. I'll send you the rest within the week. I'm writing in haste during a class. Why don't you write? Firm kisses to\nPapasha\n,\nLizaveta Mikhaylovna\nand you."
+}

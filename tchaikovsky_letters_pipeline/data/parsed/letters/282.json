@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2151)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1872 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 294",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2151)",
+    "Date": "1872 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 294",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to the year 1872 by the notepaper.",
+  "original_language": "Russian",
+  "original_text": "Душа моя!\nУбедительно прошу тебя дать мне 50, а если не можешь, то хоть 25 р[ублей] сер[ебром] в счёт остальных ста. Прости за приставанье, но, ей-Богу, погибаю.\nП. Чайковский",
+  "page_title": "Letter 282",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_282_fc37743a5c22.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "282",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_282",
+  "translation_text": "My dear chap!\nCan I press you to give me 50, or if that's not possible, then at least 25 silver rubles on account against the outstanding hundred. I apologise for pestering, but my God I'm desperate.\nP. Tchaikovsky"
+}

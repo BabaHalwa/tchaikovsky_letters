@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 110) [view ]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "March 1870 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 210",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 110) [view ]",
+    "Date": "March 1870 [1]",
+    "Language": "German",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 210",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to March 1870 by Karl Albrecht .",
+  "original_language": "German",
+  "original_text": "Ich bitte, schicke mir 4 Rubel\nSonst sterbe ich vom\nHunger\nPeter",
+  "page_title": "Letter 186",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_186_f57ed3d2dc91.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "186",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_186",
+  "translation_text": "I beg you to send me 4 rubles\nOr else I shall die from\nhunger\nPeter"
+}

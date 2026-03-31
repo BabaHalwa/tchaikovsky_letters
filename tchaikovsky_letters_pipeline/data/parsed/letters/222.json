@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 6) [view ]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1870 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 246",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 6) [view ]",
+    "Date": "1870 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 246",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to 1870 by Karl Albrecht .",
+  "original_language": "Russian",
+  "original_text": "Милый Карлуша!\nПришли мне, пожалуйста, 5 рублей сер[ебром].\nТвой друг П. Чайковский\nПоцелуй от меня моего крестного сына, который прыгает наверху, и настоящего, который прыгает внизу в кухне.",
+  "page_title": "Letter 222",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_222_020b47dba323.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "222",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_222",
+  "translation_text": "Dear\nKarlusha\n!\nPlease, send me 5 silver rubles.\nYour friend P. Tchaikovsky\nGive a kiss to my godson, who plays upstairs, and to the real one, who plays downstairs in the kitchen."
+}

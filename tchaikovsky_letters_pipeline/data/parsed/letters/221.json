@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Karl Albrecht"
+  ],
+  "addressee_raw": "Karl Albrecht",
+  "autograph_location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 5) [view ]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "1870 [1]",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 246",
+  "metadata_raw": {
+    "Addressed to": "Karl Albrecht",
+    "Autograph Location": "Moscow (Russia): Russian National Museum of Music (ф. 37, No. 5) [view ]",
+    "Date": "1870 [1]",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 246",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated to 1870 by Karl Albrecht .",
+  "original_language": "Russian",
+  "original_text": "Карлуша! Хоть ты и свинья (потому что больше любишь Лароша, чем меня), а всё-таки пришли мне 5 р[ублей] с посланным чем очень меня обяжешь.\nП. Чайковский",
+  "page_title": "Letter 221",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_221_77c025d8a607.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "221",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_221",
+  "translation_text": "Karlusha\n! Although you are a swine (because you like\nLaroche\nmore than me), all the same I should be very much obliged if you would send me 5 rubles.\nP. Tchaikovsky"
+}

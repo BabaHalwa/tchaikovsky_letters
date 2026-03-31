@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Anatoly Tchaikovsky"
+  ],
+  "addressee_raw": "Anatoly Tchaikovsky",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "17/29 May 1871",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 173 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 255–256",
+  "metadata_raw": {
+    "Addressed to": "Anatoly Tchaikovsky",
+    "Autograph Location": "unknown",
+    "Date": "17/29 May 1871",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 173 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 255–256",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Tchaikovsky met his brother Modest in Kiev , before accompanying him to their sister Aleksandra 's home at Kamenka . ↑ Vladimir Stepanovich Adamov (1838-1877), departmental director at the Ministry of Justice, and the composer's old schoolfriend from the Imperial School of Jurisprudence. No letters from Tchaikovsky to Adamov have survived.",
+  "original_language": "Russian",
+  "original_text": "17 мая 1871 г[ода]\nСладчайший леденец моего сердца!\nВыезжаю отсюда около 30-го; сутки или двое провожу Конотопе, оттуда в Киев, забираю дурака и с ним вместе пру в Каменку.\nТвой брат и повелитель.\nАдамову напишу.",
+  "page_title": "Letter 234",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_234_b2a2a37e4e8b.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "234",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_234",
+  "translation_text": "17 May 1871\nSweetest lollipop, my heart!\nI leave here around the 30th; will spend a day or two at\nKonotop\n, thence to\nKiev\n, taking the idiot with me to\nKamenka\n[1]\n.\nYour brother and master.\nI'm writing to Adamov\n[2]\n."
+}

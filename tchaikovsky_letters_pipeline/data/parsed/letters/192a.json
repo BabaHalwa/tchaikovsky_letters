@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Bernhard Cossmann"
+  ],
+  "addressee_raw": "Bernhard Cossmann",
+  "autograph_location": "Washington (District of Columbia, USA): The Library of Congress, Music Division (Moldenhauer collection, box 53) [1]",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters without Texts"
+  ],
+  "date_raw": "May 1870 (?)",
+  "first_publication": "Not published",
+  "metadata_raw": {
+    "Addressed to": "Bernhard Cossmann",
+    "Autograph Location": "Washington (District of Columbia, USA): The Library of Congress, Music Division (Moldenhauer collection, box 53) [1]",
+    "Date": "May 1870 (?)",
+    "Language": "German",
+    "Notes": "Valedictory letter on the occasion of Cossmann 's departure from the Moscow Conservatory, asking him to retain the title \"Professor am Conservatorium zu Moskau\", and signed by Nikolay Rubinstein , Tchaikovsky, Karl Klindworth , Nikolay Kashkin , Vladimir Kashperov , Herman Laroche , Aleksandr Razmadze, Ferdinand Laub , Jan Hřímalý , Eduard Langer and Aleksandr Dubuque [2]",
+    "Publication": "Not published",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ The autograph was auctioned by Christie's, London , February 1983 and at Sotheby's, London , November 1986. See Christie's, Valuable Autograph Letters, Historical Documents and Music Manuscripts. Wednesday 23 February 1983 (London, 1983), Lot 118, and Sotheby's, Continental Printed Books, Manuscripts and Music. 27 and 28 November 1986 (London, 1986), Lot 653. ↑ For a description of this letter, see Luis Sundkvist, Čajkovskijana aus alten Auktionskatalogen (2015), p. 99-100.",
+  "original_language": "German",
+  "original_text": null,
+  "page_title": "Letter 192a",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_192a_c6c6fa233977.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "192a",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_192a",
+  "translation_text": null
+}

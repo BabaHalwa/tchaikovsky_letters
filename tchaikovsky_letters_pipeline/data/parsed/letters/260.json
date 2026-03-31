@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "by June 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "by June 1872",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 279",
+    "Where written": "Moscow"
+  },
+  "notes": null,
+  "original_language": "Russian",
+  "original_text": "Друг души! Игры сегодня нет, и вообще я сегодня не могу тебя видеть, а меж тем страстно желаю. Дай знать, где ты будешь завтра обедать или вечером? Я бы не прочь был побывать у Кашкиных. А то не устроить ли завтра у меня 4-х ручную игру с Кашкиным? Ответь, одним словом, распоряжайся мной на завтра.\nП. Ч.",
+  "page_title": "Letter 260",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_260_e86dc8ad576b.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "260",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_260",
+  "translation_text": "Soul mate! There's no game today, and I cannot see you today in general, although I'd love to. Let me know where you'll be having dinner tomorrow or in the evening? I wouldn't mind visiting the\nKashkins\n. Or can you make it to mine tomorrow to play 4 hands with\nKashkin\n? Reply in a word if you can come to me tomorrow.\nP. T."
+}

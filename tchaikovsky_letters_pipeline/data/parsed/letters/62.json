@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Aleksandra Davydova"
+  ],
+  "addressee_raw": "Aleksandra Davydova",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 16, л. 9–10)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "12/24 April 1862 [1]",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 59 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 73",
+  "metadata_raw": {
+    "Addressed to": "Aleksandra Davydova",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 16, л. 9–10)",
+    "Date": "12/24 April 1862 [1]",
+    "Language": "Russian",
+    "Notes": "Postscript to a letter from Modest Tchaikovsky",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 59 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 73",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": "↑ Dated by Ippolit Tchaikovsky , who also added his own postscript to Modest 's letter.",
+  "original_language": "Russian",
+  "original_text": "Друг мой Саша! Не сердись на моё молчание. Во-первых, оно происходит не от недостатка сердечной любви к тебе, а во-вторых, рано или поздно оно разрешится огромным посланием. Я ничего не делаю вполовину и коли пишу, так много, и люблю, так от души. Надеюсь, что ты в этом не сомневаешься, и затем, целуя тебя, Лёву и Таню, есмь твой брат\nП. Чайковский",
+  "page_title": "Letter 62",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_62_a8f4e27f41f3.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "62",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_62",
+  "translation_text": "Sasha\n, my friend! Don't be angry on account of my silence. In the first place, it is not due to a lack of heartfelt love for you, and in the second, it will unravel into a huge letter sooner or later. I never do anything by halves, and if I write, then it has to be a lot, and if I love, then it is with all my heart. I hope that you have no doubts about this, and thereupon, after kissing you,\nLyova\nand\nTanya\n, I remain your brother\nP. Tchaikovsky"
+}

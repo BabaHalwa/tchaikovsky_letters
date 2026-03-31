@@ -1,0 +1,36 @@
+{
+  "addressee_names": [
+    "Pyotr Jurgenson"
+  ],
+  "addressee_raw": "Pyotr Jurgenson",
+  "autograph_location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2134)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "16/28 May 1872",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 277",
+  "metadata_raw": {
+    "Addressed to": "Pyotr Jurgenson",
+    "Autograph Location": "Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve (a 3 , No. 2134)",
+    "Date": "16/28 May 1872",
+    "Language": "Russian",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 277",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Here Tchaikovsky is making a joke on Jurgenson 's patronymic name, Pyotr Ivanovich. ↑ The first set of Children's Songs on Russian and Ukrainian Tunes by Mariya Mamontova , which Tchaikovsky had edited and harmonised. They were published by Jurgenson in August the same year.",
+  "original_language": "Russian",
+  "original_text": "Любезный Пётр Иванов сын!\nПосылаю тебе корректуру Мамонтовой. А ты пришли мне, прошу убедительно, 25 р[ублей] сер[ебром].\nТвой П. Чайковский",
+  "page_title": "Letter 258",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_258_92f92f083606.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "258",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_258",
+  "translation_text": "Gracious son of Pyotr Ivanov!\n[1]\nI'm sending you the\nMamontova\nproofs\n[2]\n. And now I earnestly ask you to send me 25 silver rubles.\nYours P. Tchaikovsky"
+}

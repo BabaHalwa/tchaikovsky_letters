@@ -1,0 +1,38 @@
+{
+  "addressee_names": [
+    "Mily Balakirev"
+  ],
+  "addressee_raw": "Mily Balakirev",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 24)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts",
+    "Telegrams"
+  ],
+  "date_raw": "25 February/9 March 1870",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 205 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 151",
+  "metadata_raw": {
+    "Addressed to": "Mily Balakirev",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 24)",
+    "Date": "25 February/9 March 1870",
+    "Language": "Russian",
+    "Notes": "Telegram",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 205 Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 151",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ In Letter 180 to Balakirev , 23 February/7 March 1870, Tchaikovsky mentioned that Nikolay Rubinstein had fainted after conducting a long symphony concert of the Russian Musical Society in Moscow . Balakirev immediately sent Tchaikovsky a telegram (dated 24 February/8 March), in which he said that he was very worried about the news of Rubinstein 's illness and asked for further information. See Balakirev 's telegram in Милий Алексеевич Балакирев. Воспоминания и письма (1962), p. 151. ↑ This refers to the plans for inviting Balakirev to conduct an RMS concert in Moscow during that season.",
+  "original_language": "Russian",
+  "original_text": "Рубинштейн здоров, благодарит за участие. Петербург не приедет. Когда вас ждать Москву.\nЧайковский",
+  "page_title": "Letter 181",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_181_347bf4ca28fb.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "181",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_181",
+  "translation_text": "Rubinstein\nis well, thanks for concern\n[1]\n. [He is] not coming to\nPetersburg\n. When can we expect you in\nMoscow\n?\n[2]\nTchaikovsky"
+}

@@ -1,0 +1,37 @@
+{
+  "addressee_names": [
+    "Ivan Klimenko"
+  ],
+  "addressee_raw": "Ivan Klimenko",
+  "autograph_location": "unknown",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "16/28 March 1871",
+  "first_publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 254",
+  "metadata_raw": {
+    "Addressed to": "Ivan Klimenko",
+    "Autograph Location": "unknown",
+    "Date": "16/28 March 1871",
+    "Language": "Russian",
+    "Notes": "Manuscript copy in Klin (Russia): Tchaikovsky State Memorial Musical Museum-Reserve",
+    "Publication": "П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 254",
+    "Where written": "Moscow"
+  },
+  "notes": "↑ Dated according to Ivan Klimenko 's note on the manuscript copy (\"first half of 1871\") and the fact that the first concert featuring Tchaikovsky's works took place in Moscow on 16/28 March 1871, with soloists including Yelizaveta Lavrovskaya .",
+  "original_language": "Russian",
+  "original_text": "Сегодня утром в Консерваторию явилась Малоземова с нарочною целью передать тебе от Лавровской билет на сегодняшний концерт. Очень жаль, что не застал тебя, хотел с тобой обедать.\nПётр Великий",
+  "page_title": "Letter 232",
+  "parse_warnings": [],
+  "place_written_raw": "Moscow",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\letter_232_63690e0c6928.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "232",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/letter_232",
+  "translation_text": "This morning\nMalozyomova\nturned up at the Conservatory with the sole intention of passing on to you a ticket from\nLavrovskaya\nfor today's concert\n[1]\n. It's a great pity she didn't catch you, as she wanted to have dinner with you.\nPeter the Great"
+}

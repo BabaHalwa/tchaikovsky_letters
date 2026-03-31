@@ -1,0 +1,38 @@
+{
+  "addressee_names": [
+    "Aleksandra Tchaikovskaya",
+    "Ilya Tchaikovsky"
+  ],
+  "addressee_raw": "Aleksandra Tchaikovskaya and Ilya Tchaikovsky",
+  "autograph_location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 33, л. 7–8)",
+  "categories": [
+    "Categories",
+    "Letters",
+    "Letters with Translations",
+    "Letters with Texts"
+  ],
+  "date_raw": "10/22 December 1850",
+  "first_publication": "П. И. Чайковский. Письма к родным (1940), p. 14 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 16",
+  "metadata_raw": {
+    "Addressed to": "Aleksandra Tchaikovskaya and Ilya Tchaikovsky",
+    "Autograph Location": "Saint Petersburg (Russia): National Library of Russia (ф. 834, ед. хр. 33, л. 7–8)",
+    "Date": "10/22 December 1850",
+    "Language": "Russian",
+    "Notes": "Postscript to a letter from his brother Nikolay and their guardian Modest Vakar dated \"10 December 1850\" [1]",
+    "Publication": "П. И. Чайковский. Письма к родным (1940), p. 14 П. И. Чайковский. Полное собрание сочинений, том V (1959), p. 16",
+    "Where written": "Saint Petersburg"
+  },
+  "notes": "↑ Note by Vladimir Zhdanov in П. И. Чайковский. Письма к родным (1940), p. 660. ↑ The letters which Tchaikovsky received from his parents during all of these early years have not survived — note by Vladimir Zhdanov in П. И. Чайковский. Письма к родным (1940), p. 660.",
+  "original_language": "Russian",
+  "original_text": "Милые Папаша и Мамаша\nЯ очень был рад, когда получил от вас письмо. Но когда узнал о болезни Сашинькиной то меня это очень испугало. Но слава Богу я и Коля здоровы, извините меня Мамашинька и милый Папашенька что я так долго к вам не писал. Прощайте милые родители, прошу вашего благословления. Ваш сын,\nП. Чайковский",
+  "page_title": "Letter 12",
+  "parse_warnings": [],
+  "place_written_raw": "Saint Petersburg",
+  "raw_html_path": "C:\\funnyapps\\tchaikovsky_letters_app\\tchaikovsky_letters_pipeline\\data\\raw\\letters\\Letter_12_3afcf6ecdedd784e.html",
+  "source_attribution": "Tchaikovsky Research",
+  "source_letter_no": "12",
+  "source_license": "CC BY-NC-SA 4.0 unless otherwise noted",
+  "source_project": "Tchaikovsky Research",
+  "source_url": "https://en.tchaikovsky-research.net/pages/Letter_12",
+  "translation_text": "Dear\nPapasha\nand\nMamasha\nI was very glad when I received a letter from you\n[2]\n. However, when I found out about\nSashinka\n's illness I was very frightened. But thanks be to God,\nKolya\nand I are well. Forgive me,\nMamashinka\nand dear\nPapashenka\n, for not having written to you so long. Goodbye, dear parents, I ask for your blessing. Your son,\nP. Tchaikovsky"
+}
